@@ -159,7 +159,9 @@
 | 26 | [socialscan](https://github.com/iojw/socialscan) 🆕 | 🟢 | 🟢 | Email/username availability checker |
 | 27 | [Namechk](https://namechk.com) 🆕 | 🟡 | ❌ | Username & domain availability |
 | 28 | [IDCrawl](https://www.idcrawl.com) 🆕 | 🟡 | ❌ | Free people search engine |
-| 29 | [Usersearch.org](https://usersearch.org) 🆕 | 🟢 | ❌ | Free social network search |
+| 29 | [UserSearch](https://usersearch.com/) 🆕 | 🟡 | 🔵 | Plataforma profissional para pesquisar usernames, emails e telefones com dados públicos e premium integrados |
+
+**Acesso ao UserSearch:** Algumas buscas de usernames dispensam conta; o acesso completo requer conta aprovada para uso profissional a partir de 18 anos, e os dados premium são pagos. A API OneQuery está incluída na assinatura para organizações autorizadas e avaliadas pelo fornecedor.
 
 ### 1.3 Email OSINT
 
